@@ -1,9 +1,13 @@
 import { createBrowserRouter } from 'react-router-dom'
 import App from '../App'
-import AdminDashboard from '../routes/AdminDashboard'
-import Tenants from '../routes/Tenants'
+import AdminDashboard from '../routes/admin/AdminDashboard'
+import Tenants from '../routes/admin/Tenants'
 import NotFound from '../routes/NotFound'
 import ErrorBoundary from '../routes/ErrorBoundary'
+
+import { registerLicense } from '@syncfusion/ej2-base'
+registerLicense(import.meta.env.VITE_SYNCFUSION_LICENSE_KEY)
+
 
 const router = createBrowserRouter([
   {
